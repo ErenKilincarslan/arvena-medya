@@ -87,6 +87,7 @@ Aşağıdaki liste `D:/arvena-ajanlar/esitle.mjs` tarafından `kayit.json`'dan o
 - `site-test` (haiku) — Lint/build, sayfa yanıtı, kırık bağlantı, sitemap/OG kontrolü — depolar: arvena-website
 - `performans-denetci` (sonnet) — Next.js performans denetimi — depolar: arvena-website
 - `test-calistirici` (haiku) — Test/lint/build çalıştırıp kısa sonuç bildirir — depolar: tüm depolar + kullanıcı düzeyi (diğer projeler)
+- `mimari-denetci` (sonnet) — Mobil kodunda (Kotlin + Python sunucu) mimari sürtünmeyi bulur, en kazançlı 3-5 yeniden düzenlemeyi önerir — depolar: arvena-mobil
 
 ### Genel Yardımcılar
 - `hizli-yardimci` (haiku) — Arama, okuma/özetleme, komut çalıştırma, küçük mekanik işler — depolar: tüm depolar + kullanıcı düzeyi (diğer projeler)
