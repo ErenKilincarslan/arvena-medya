@@ -54,6 +54,7 @@ Aşağıdaki liste `D:/arvena-ajanlar/esitle.mjs` tarafından `kayit.json`'dan o
 - `rakip-gundem-takipcisi` (sonnet) — Haftalık rakip ve Ankara/Sincan imar-gayrimenkul gündemi raporu — depolar: arvena-website
 - `imar-sorgucu` (sonnet) — Belediye CBS'den imar durumu, plan notu ve yol cepheleri — depolar: arvena-parsel-db
 - `tkgm-sorgucu` (haiku) — TKGM Parsel Sorgu'dan yüzölçümü, nitelik, koordinat, kenar uzunlukları — depolar: arvena-parsel-db
+- `mevzuat-degisiklik-izleyici` (sonnet) — Aylık mevzuat güncellemesinde değişen maddelerden etkilenen blog, Reels ve hesap kurallarını bulur — depolar: arvena-website, arvena-parsel-db
 
 ### İçerik ve Medya
 - `icerik-yazari` (sonnet) — Blog, karusel, caption ve LinkedIn taslakları — depolar: arvena-website
@@ -61,6 +62,7 @@ Aşağıdaki liste `D:/arvena-ajanlar/esitle.mjs` tarafından `kayit.json`'dan o
 - `turkce-editor` (sonnet) — Türkçe metin son okuma ve YZ yazım izlerini temizleme — depolar: tüm depolar
 - `instagram-denetci` (sonnet) — Instagram paketi/profil 0-100 puanlama — depolar: arvena-website
 - `seo-kontrolcu` (haiku) — Blog/sayfa SEO denetimi — depolar: arvena-website
+- `yayin-sonrasi-dogrulayici` (haiku) — Yayınlanan içeriğin canlı hâlini onaylı paketle ve LinkedIn kurallarıyla karşılaştırır — depolar: arvena-website
 
 ### Tasarım ve Görsel
 - `tasarim-denetcisi` (sonnet) — Site tasarımı puanlama ve "YZ yapmış" izleri — depolar: arvena-website
@@ -76,6 +78,7 @@ Aşağıdaki liste `D:/arvena-ajanlar/esitle.mjs` tarafından `kayit.json`'dan o
 - `vaziyet-tasarim-denetcisi` (sonnet) — Vaziyet seçeneklerini mimari kurgu açısından puanlar — depolar: arvena-parsel-db
 - `vaziyet-pazar-denetcisi` (sonnet) — Vaziyeti pazar normlarına göre 100 üzerinden puanlar — depolar: arvena-parsel-db
 - `hesap-dogrulayici` (sonnet) — Para/alan/pay hesabını bağımsız yeniden hesaplar — depolar: tüm depolar + kullanıcı düzeyi (diğer projeler)
+- `parsel-kayit-kalite-denetcisi` (haiku) — Parsel kayıtlarında eksik alan ve eski sorgu tarihi kontrolü — depolar: arvena-parsel-db
 
 ### Müşteri İlişkileri
 - `musteri-adayi-degerlendirici` (sonnet) — Gelen talebi ayıklar, puanlar, A/B/C öncelik, yanıt taslağı — depolar: arvena-website
@@ -88,6 +91,8 @@ Aşağıdaki liste `D:/arvena-ajanlar/esitle.mjs` tarafından `kayit.json`'dan o
 - `performans-denetci` (sonnet) — Next.js performans denetimi — depolar: arvena-website
 - `test-calistirici` (haiku) — Test/lint/build çalıştırıp kısa sonuç bildirir — depolar: tüm depolar + kullanıcı düzeyi (diğer projeler)
 - `mimari-denetci` (sonnet) — Mobil kodunda (Kotlin + Python sunucu) mimari sürtünmeyi bulur, en kazançlı 3-5 yeniden düzenlemeyi önerir — depolar: arvena-mobil
+- `mobil-sunucu-sema-denetcisi` (sonnet) — Mobil sunucu şema göçlerini, API ve kayıt izi KVKK kurallarını denetler — depolar: arvena-mobil
+- `icerik-servis-sozlesme-denetcisi` (haiku) — İçerik servisinin API sözleşmesini ve onu çağıran projelerle geriye dönük uyumu denetler — depolar: arvena-icerik, arvena-mobil, arvena-website
 
 ### Genel Yardımcılar
 - `hizli-yardimci` (haiku) — Arama, okuma/özetleme, komut çalıştırma, küçük mekanik işler — depolar: tüm depolar + kullanıcı düzeyi (diğer projeler)
