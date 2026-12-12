@@ -89,6 +89,7 @@ Aşağıdaki liste `D:/arvena-ajanlar/esitle.mjs` tarafından `kayit.json`'dan o
 - `hesap-dogrulayici` (sonnet) — Para/alan/pay hesabını bağımsız yeniden hesaplar — depolar: tüm depolar + kullanıcı düzeyi (diğer projeler)
 - `parsel-kayit-kalite-denetcisi` (haiku) — Parsel kayıtlarında eksik alan ve eski sorgu tarihi kontrolü — depolar: arvena-parsel-db
 - `kidemli-mimar` (sonnet) — Vaziyet planını tasarlar, çizer, denetler, görsele bakıp düzeltir — depolar: arvena-parsel-db
+- `serefiye-kat-karsiligi-hesapcisi` (sonnet) — Parsel-db daire listesini (senaryo.json) şerefiye girdisine çevirir, website serefiye kodunu çağırarak dağıtım ve HTML üretir; araclar/serefiye/uret.mjs aracını yazar/bakımını yapar; şerefiye bölümünü satış ekranına (render'sız da) entegre eder — depolar: tüm depolar
 
 ### Müşteri İlişkileri
 - `musteri-adayi-degerlendirici` (sonnet) — Gelen talebi ayıklar, puanlar, A/B/C öncelik, yanıt taslağı — depolar: arvena-website
